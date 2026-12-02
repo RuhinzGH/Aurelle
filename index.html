@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurelle — The Beauty House</title>
+  <meta name="description" content="Aurelle: a curated beauty house for makeup, skincare, fragrance, hair, nails, body and tools from the world's most-loved brands.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="top">
+  <div class="header__inner">
+    <a href="#top" class="logo" aria-label="Aurelle home">AURELLE<span>beauty house</span></a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#categories">Categories</a>
+      <a href="#shop">Shop</a>
+      <a href="#brands">Brands</a>
+      <a href="#promise">Our promise</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" id="searchJump" type="button" aria-label="Search products">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn bag" type="button" aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="bag__count" id="bagCount">0</span>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__blob hero__blob--1"></div>
+  <div class="hero__blob hero__blob--2"></div>
+  <div class="hero__blob hero__blob--3"></div>
+
+  <div class="hero__copy">
+    <p class="eyebrow">The winter edit · 2026</p>
+    <h1>Beauty,<br><em>beautifully</em> curated.</h1>
+    <p class="hero__lead">Fifty-two coveted formulas from the world's most-loved houses, from Dior and Chanel to Lakmé and Minimalist, gathered in one serene edit.</p>
+    <div class="hero__cta">
+      <a href="#shop" class="btn btn--dark">Shop the edit</a>
+      <a href="#categories" class="btn btn--ghost">Browse categories</a>
+    </div>
+    <ul class="hero__stats">
+      <li><strong>52</strong><span>products</span></li>
+      <li><strong>9</strong><span>categories</span></li>
+      <li><strong>40+</strong><span>brands</span></li>
+    </ul>
+  </div>
+
+  <div class="hero__art" aria-hidden="true">
+    <div class="hero__ring"></div>
+    <div class="float f1" style="--c1:#f0d6a4;--c2:#1b1b1b"><i class="shape shape--perfume"></i></div>
+    <div class="float f2" style="--c1:#a3122a;--c2:#1d1d1f"><i class="shape shape--lipstick"></i></div>
+    <div class="float f3" style="--c1:#ead2bd;--c2:#b9906a"><i class="shape shape--compact"></i></div>
+    <div class="float f4" style="--c1:#e26a85;--c2:#f1ece6"><i class="shape shape--wand"></i></div>
+    <div class="float f5" style="--c1:#f5c4d2;--c2:#b9bfc6"><i class="shape shape--jar"></i></div>
+  </div>
+</section>
+
+<!-- ============ BRAND MARQUEE ============ -->
+<section class="marquee" id="brands" aria-label="Brands we carry">
+  <div class="marquee__track">
+    <span>Dior</span><span>Chanel</span><span>Fenty Beauty</span><span>Charlotte Tilbury</span><span>MAC</span><span>Estée Lauder</span><span>NARS</span><span>Rare Beauty</span><span>Lakmé</span><span>Clinique</span><span>The Ordinary</span><span>Huda Beauty</span><span>Laneige</span><span>Kérastase</span><span>Jo Malone London</span><span>OPI</span>
+    <span aria-hidden="true">Dior</span><span aria-hidden="true">Chanel</span><span aria-hidden="true">Fenty Beauty</span><span aria-hidden="true">Charlotte Tilbury</span><span aria-hidden="true">MAC</span><span aria-hidden="true">Estée Lauder</span><span aria-hidden="true">NARS</span><span aria-hidden="true">Rare Beauty</span><span aria-hidden="true">Lakmé</span><span aria-hidden="true">Clinique</span><span aria-hidden="true">The Ordinary</span><span aria-hidden="true">Huda Beauty</span><span aria-hidden="true">Laneige</span><span aria-hidden="true">Kérastase</span><span aria-hidden="true">Jo Malone London</span><span aria-hidden="true">OPI</span>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="section" id="categories">
+  <div class="section__head reveal">
+    <p class="eyebrow">Find your ritual</p>
+    <h2>Shop by category</h2>
+  </div>
+
+  <div class="cats">
+    <button class="cat reveal" data-filter="face" type="button" style="--c1:#d6ab86;--c2:#c9a45c">
+      <span class="cat__art"><i class="shape shape--bottle"></i></span>
+      <span class="cat__name">Face</span><span class="cat__sub">Foundation · Blush · Glow</span>
+    </button>
+    <button class="cat reveal" data-filter="eyes" type="button" style="--c1:#c98e72;--c2:#e9d3c4;--c3:#6e3b2d">
+      <span class="cat__art"><i class="shape shape--palette"></i></span>
+      <span class="cat__name">Eyes</span><span class="cat__sub">Mascara · Liner · Palettes</span>
+    </button>
+    <button class="cat reveal" data-filter="lips" type="button" style="--c1:#a3122a;--c2:#1d1d1f">
+      <span class="cat__art"><i class="shape shape--lipstick"></i></span>
+      <span class="cat__name">Lips</span><span class="cat__sub">Lipstick · Gloss · Balm</span>
+    </button>
+    <button class="cat reveal" data-filter="skincare" type="button" style="--c1:#f2c94c;--c2:#f6f3ec">
+      <span class="cat__art"><i class="shape shape--bottle"></i></span>
+      <span class="cat__name">Skincare</span><span class="cat__sub">Serums · Cleansers · SPF</span>
+    </button>
+    <button class="cat reveal" data-filter="fragrance" type="button" style="--c1:#f0d6a4;--c2:#1b1b1b">
+      <span class="cat__art"><i class="shape shape--perfume"></i></span>
+      <span class="cat__name">Fragrance</span><span class="cat__sub">Eau de parfum · Cologne</span>
+    </button>
+    <button class="cat reveal" data-filter="hair" type="button" style="--c1:#3a7d96;--c2:#e2742c">
+      <span class="cat__art"><i class="shape shape--bottle"></i></span>
+      <span class="cat__name">Hair</span><span class="cat__sub">Oils · Treatments</span>
+    </button>
+    <button class="cat reveal" data-filter="nails" type="button" style="--c1:#b3122a;--c2:#1b1b1b">
+      <span class="cat__art"><i class="shape shape--polish"></i></span>
+      <span class="cat__name">Nails</span><span class="cat__sub">Lacquers · Gel colour</span>
+    </button>
+    <button class="cat reveal" data-filter="body" type="button" style="--c1:#f2c14e;--c2:#e0627a">
+      <span class="cat__art"><i class="shape shape--jar"></i></span>
+      <span class="cat__name">Body</span><span class="cat__sub">Butters · Lotions</span>
+    </button>
+    <button class="cat reveal" data-filter="tools" type="button" style="--c1:#f07f98;--c2:#1b1b1b">
+      <span class="cat__art"><i class="shape shape--sponge"></i></span>
+      <span class="cat__name">Tools</span><span class="cat__sub">Brushes · Sponges</span>
+    </button>
+  </div>
+</section>
+
+<!-- ============ SHOP ============ -->
+<section class="section shop" id="shop">
+  <div class="section__head reveal">
+    <p class="eyebrow">The edit</p>
+    <h2>Every product, beautifully grouped</h2>
+  </div>
+
+  <!-- Toolbar: search, category chips, brand, sort -->
+  <div class="toolbar" id="toolbar">
+    <div class="toolbar__row">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="search" type="search" placeholder="Search lipstick, Dior, serum…  (press / )" autocomplete="off" aria-label="Search products">
+      </label>
+      <div class="selects">
+        <label class="select"><span>Brand</span>
+          <select id="brand"><option value="all">All brands</option></select>
+        </label>
+        <label class="select"><span>Sort</span>
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="az">Name: A to Z</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by category">
+      <button class="chip is-active" data-filter="all" type="button" aria-pressed="true">All <b></b></button>
+      <button class="chip" data-filter="face" type="button" aria-pressed="false">Face <b></b></button>
+      <button class="chip" data-filter="eyes" type="button" aria-pressed="false">Eyes <b></b></button>
+      <button class="chip" data-filter="lips" type="button" aria-pressed="false">Lips <b></b></button>
+      <button class="chip" data-filter="skincare" type="button" aria-pressed="false">Skincare <b></b></button>
+      <button class="chip" data-filter="fragrance" type="button" aria-pressed="false">Fragrance <b></b></button>
+      <button class="chip" data-filter="hair" type="button" aria-pressed="false">Hair <b></b></button>
+      <button class="chip" data-filter="nails" type="button" aria-pressed="false">Nails <b></b></button>
+      <button class="chip" data-filter="body" type="button" aria-pressed="false">Body <b></b></button>
+      <button class="chip" data-filter="tools" type="button" aria-pressed="false">Tools <b></b></button>
+    </div>
+    <p class="result" id="result" aria-live="polite"></p>
+  </div>
+
+  <!-- ===== FACE ===== -->
+  <section class="group" data-group="face">
+    <header class="group__head"><h3>Face</h3><p>Foundations, concealers, powders and a little glow.</p></header>
+    <div class="grid">
+      <article class="card" data-cat="face" data-price="3200" style="--c1:#c69872;--c2:#1d1d1f">
+        <div class="card__media"><i class="shape shape--bottle"></i><span class="tag">Bestseller</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Fenty Beauty</p><h4 class="card__name">Pro Filt'r Soft Matte Longwear Foundation</h4><p class="card__meta">Foundation · 32 ml</p>
+          <div class="card__foot"><span class="price">₹3,200</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="face" data-price="4300" style="--c1:#d6ab86;--c2:#c9a45c">
+        <div class="card__media"><i class="shape shape--bottle"></i><span class="tag">Cult</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Estée Lauder</p><h4 class="card__name">Double Wear Stay-in-Place Foundation</h4><p class="card__meta">Foundation · 30 ml</p>
+          <div class="card__foot"><span class="price">₹4,300</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="face" data-price="599" style="--c1:#e2b893;--c2:#e9e4de">
+        <div class="card__media"><i class="shape shape--bottle"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Maybelline New York</p><h4 class="card__name">Fit Me Matte + Poreless Foundation</h4><p class="card__meta">Foundation · 30 ml</p>
+          <div class="card__foot"><span class="price">₹599</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="face" data-price="2900" style="--c1:#e7c3a0;--c2:#1b1b1b">
+        <div class="card__media"><i class="shape shape--wand"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">NARS</p><h4 class="card__name">Radiant Creamy Concealer</h4><p class="card__meta">Concealer · 6 ml</p>
+          <div class="card__foot"><span class="price">₹2,900</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="face" data-price="2800" style="--c1:#efe3ea;--c2:#5b5b66">
+        <div class="card__media"><i class="shape shape--tube"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Smashbox</p><h4 class="card__name">Photo Finish Smooth &amp; Blur Primer</h4><p class="card__meta">Primer · 30 ml</p>
+          <div class="card__foot"><span class="price">₹2,800</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="face" data-price="4100" style="--c1:#ead2bd;--c2:#b9906a">
+        <div class="card__media"><i class="shape shape--compact"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Charlotte Tilbury</p><h4 class="card__name">Airbrush Flawless Finish Setting Powder</h4><p class="card__meta">Powder · 8 g</p>
+          <div class="card__foot"><span class="price">₹4,100</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="face" data-price="2100" style="--c1:#e26a85;--c2:#f1ece6">
+        <div class="card__media"><i class="shape shape--wand"></i><span class="tag">Bestseller</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Rare Beauty</p><h4 class="card__name">Soft Pinch Liquid Blush</h4><p class="card__meta">Blush · 7.5 ml</p>
+          <div class="card__foot"><span class="price">₹2,100</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="face" data-price="3000" style="--c1:#a8724c;--c2:#f2b8c6">
+        <div class="card__media"><i class="shape shape--compact"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Benefit Cosmetics</p><h4 class="card__name">Hoola Matte Bronzer</h4><p class="card__meta">Bronzer · 8 g</p>
+          <div class="card__foot"><span class="price">₹3,000</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="face" data-price="3000" style="--c1:#f1d7a2;--c2:#2a2a2c">
+        <div class="card__media"><i class="shape shape--compact"></i><span class="tag">Glow</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Fenty Beauty</p><h4 class="card__name">Killawatt Freestyle Highlighter</h4><p class="card__meta">Highlighter · 7 g</p>
+          <div class="card__foot"><span class="price">₹3,000</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="face" data-price="675" style="--c1:#dcb08c;--c2:#111111">
+        <div class="card__media"><i class="shape shape--compact"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Lakmé</p><h4 class="card__name">9to5 Primer + Matte Powder Foundation</h4><p class="card__meta">Compact · 9 g</p>
+          <div class="card__foot"><span class="price">₹675</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== EYES ===== -->
+  <section class="group" data-group="eyes">
+    <header class="group__head"><h3>Eyes</h3><p>Lashes, liners, brows and palettes worth staring at.</p></header>
+    <div class="grid">
+      <article class="card" data-cat="eyes" data-price="799" style="--c1:#e2557a;--c2:#202024">
+        <div class="card__media"><i class="shape shape--wand"></i><span class="tag">Bestseller</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Maybelline New York</p><h4 class="card__name">Lash Sensational Sky High Mascara</h4><p class="card__meta">Mascara · 7.2 ml</p>
+          <div class="card__foot"><span class="price">₹799</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="eyes" data-price="2950" style="--c1:#2b2b2e;--c2:#c9a45c">
+        <div class="card__media"><i class="shape shape--wand"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Lancôme</p><h4 class="card__name">Lash Idôle Lash-Lifting Mascara</h4><p class="card__meta">Mascara · 8 ml</p>
+          <div class="card__foot"><span class="price">₹2,950</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="eyes" data-price="299" style="--c1:#151515;--c2:#2c3e8f">
+        <div class="card__media"><i class="shape shape--pencil"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Lakmé</p><h4 class="card__name">Eyeconic Kajal</h4><p class="card__meta">Kajal · 0.35 g</p>
+          <div class="card__foot"><span class="price">₹299</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="eyes" data-price="2200" style="--c1:#1b1b1b;--c2:#9a9aa0">
+        <div class="card__media"><i class="shape shape--wand"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Stila</p><h4 class="card__name">Stay All Day Waterproof Liquid Eye Liner</h4><p class="card__meta">Eyeliner · 0.5 ml</p>
+          <div class="card__foot"><span class="price">₹2,200</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="eyes" data-price="2600" style="--c1:#c98e72;--c2:#e9d3c4;--c3:#6e3b2d">
+        <div class="card__media"><i class="shape shape--palette"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Huda Beauty</p><h4 class="card__name">Nude Obsessions Eyeshadow Palette</h4><p class="card__meta">Palette · 9 shades</p>
+          <div class="card__foot"><span class="price">₹2,600</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="eyes" data-price="4600" style="--c1:#e0a6a0;--c2:#c78f8f;--c3:#5c2b33">
+        <div class="card__media"><i class="shape shape--palette"></i><span class="tag">Cult</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Urban Decay</p><h4 class="card__name">Naked3 Eyeshadow Palette</h4><p class="card__meta">Palette · 12 shades</p>
+          <div class="card__foot"><span class="price">₹4,600</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="eyes" data-price="2300" style="--c1:#5b3a2a;--c2:#c7a987">
+        <div class="card__media"><i class="shape shape--pencil"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Anastasia Beverly Hills</p><h4 class="card__name">Brow Wiz Ultra-Slim Pencil</h4><p class="card__meta">Brow pencil · 0.085 g</p>
+          <div class="card__foot"><span class="price">₹2,300</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== LIPS ===== -->
+  <section class="group" data-group="lips">
+    <header class="group__head"><h3>Lips</h3><p>Iconic reds, everyday nudes and glossy balms.</p></header>
+    <div class="grid">
+      <article class="card" data-cat="lips" data-price="1950" style="--c1:#a3122a;--c2:#1d1d1f">
+        <div class="card__media"><i class="shape shape--lipstick"></i><span class="tag">Icon</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">MAC</p><h4 class="card__name">Matte Lipstick, Ruby Woo</h4><p class="card__meta">Lipstick · 3 g</p>
+          <div class="card__foot"><span class="price">₹1,950</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="lips" data-price="3300" style="--c1:#c88a84;--c2:#c9a0a0">
+        <div class="card__media"><i class="shape shape--lipstick"></i><span class="tag">Bestseller</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Charlotte Tilbury</p><h4 class="card__name">Matte Revolution, Pillow Talk</h4><p class="card__meta">Lipstick · 3.5 g</p>
+          <div class="card__foot"><span class="price">₹3,300</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="lips" data-price="3600" style="--c1:#ea8aa2;--c2:#d8d8de">
+        <div class="card__media"><i class="shape shape--lipstick"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Dior</p><h4 class="card__name">Addict Lip Glow Balm</h4><p class="card__meta">Lip balm · 3.2 g</p>
+          <div class="card__foot"><span class="price">₹3,600</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="lips" data-price="2000" style="--c1:#dc9a86;--c2:#e6c48f">
+        <div class="card__media"><i class="shape shape--wand"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Fenty Beauty</p><h4 class="card__name">Gloss Bomb Universal Lip Luminizer</h4><p class="card__meta">Lip gloss · 9 ml</p>
+          <div class="card__foot"><span class="price">₹2,000</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="lips" data-price="699" style="--c1:#8e2340;--c2:#222222">
+        <div class="card__media"><i class="shape shape--wand"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Maybelline New York</p><h4 class="card__name">SuperStay Matte Ink Liquid Lipstick</h4><p class="card__meta">Liquid lipstick · 5 ml</p>
+          <div class="card__foot"><span class="price">₹699</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="lips" data-price="450" style="--c1:#9b5a4e;--c2:#1b1b1b">
+        <div class="card__media"><i class="shape shape--pencil"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">NYX Professional Makeup</p><h4 class="card__name">Slim Lip Pencil</h4><p class="card__meta">Lip liner · 1 g</p>
+          <div class="card__foot"><span class="price">₹450</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="lips" data-price="1650" style="--c1:#f2a3b6;--c2:#f7d6df">
+        <div class="card__media"><i class="shape shape--jar"></i><span class="tag">Cult</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Laneige</p><h4 class="card__name">Lip Sleeping Mask, Berry</h4><p class="card__meta">Lip mask · 20 g</p>
+          <div class="card__foot"><span class="price">₹1,650</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== SKINCARE ===== -->
+  <section class="group" data-group="skincare">
+    <header class="group__head"><h3>Skincare</h3><p>Serums, cleansers, moisturisers and daily SPF.</p></header>
+    <div class="grid">
+      <article class="card" data-cat="skincare" data-price="650" style="--c1:#f3efe7;--c2:#1b1b1b">
+        <div class="card__media"><i class="shape shape--bottle"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">The Ordinary</p><h4 class="card__name">Niacinamide 10% + Zinc 1%</h4><p class="card__meta">Serum · 30 ml</p>
+          <div class="card__foot"><span class="price">₹650</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="skincare" data-price="699" style="--c1:#f2c94c;--c2:#f6f3ec">
+        <div class="card__media"><i class="shape shape--bottle"></i><span class="tag">New</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Minimalist</p><h4 class="card__name">10% Vitamin C Face Serum</h4><p class="card__meta">Serum · 30 ml</p>
+          <div class="card__foot"><span class="price">₹699</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="skincare" data-price="7200" style="--c1:#7b4a22;--c2:#c9a45c">
+        <div class="card__media"><i class="shape shape--bottle"></i><span class="tag">Icon</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Estée Lauder</p><h4 class="card__name">Advanced Night Repair Serum</h4><p class="card__meta">Serum · 50 ml</p>
+          <div class="card__foot"><span class="price">₹7,200</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="skincare" data-price="1150" style="--c1:#e9f1f8;--c2:#2f6fb0">
+        <div class="card__media"><i class="shape shape--tube"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">CeraVe</p><h4 class="card__name">Hydrating Facial Cleanser</h4><p class="card__meta">Cleanser · 236 ml</p>
+          <div class="card__foot"><span class="price">₹1,150</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="skincare" data-price="420" style="--c1:#f4f6f8;--c2:#2a5aa8">
+        <div class="card__media"><i class="shape shape--tube"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Cetaphil</p><h4 class="card__name">Gentle Skin Cleanser</h4><p class="card__meta">Cleanser · 125 ml</p>
+          <div class="card__foot"><span class="price">₹420</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="skincare" data-price="2750" style="--c1:#e6a53a;--c2:#f4f1ea">
+        <div class="card__media"><i class="shape shape--bottle"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Kiehl's</p><h4 class="card__name">Calendula Herbal-Extract Toner</h4><p class="card__meta">Toner · 250 ml</p>
+          <div class="card__foot"><span class="price">₹2,750</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="skincare" data-price="3350" style="--c1:#f5c4d2;--c2:#b9bfc6">
+        <div class="card__media"><i class="shape shape--jar"></i><span class="tag">Bestseller</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Clinique</p><h4 class="card__name">Moisture Surge 100H Auto-Replenishing Hydrator</h4><p class="card__meta">Moisturiser · 50 ml</p>
+          <div class="card__foot"><span class="price">₹3,350</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="skincare" data-price="1950" style="--c1:#fbfbfb;--c2:#f39c1f">
+        <div class="card__media"><i class="shape shape--tube"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">La Roche-Posay</p><h4 class="card__name">Anthelios UVMune 400 Invisible Fluid SPF 50+</h4><p class="card__meta">Sunscreen · 50 ml</p>
+          <div class="card__foot"><span class="price">₹1,950</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="skincare" data-price="1050" style="--c1:#5c5a58;--c2:#e9e6e1">
+        <div class="card__media"><i class="shape shape--jar"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Innisfree</p><h4 class="card__name">Super Volcanic Pore Clay Mask</h4><p class="card__meta">Mask · 100 ml</p>
+          <div class="card__foot"><span class="price">₹1,050</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== FRAGRANCE ===== -->
+  <section class="group" data-group="fragrance">
+    <header class="group__head"><h3>Fragrance</h3><p>Signature scents, from timeless florals to fresh woods.</p></header>
+    <div class="grid">
+      <article class="card" data-cat="fragrance" data-price="13500" style="--c1:#f0d6a4;--c2:#1b1b1b">
+        <div class="card__media"><i class="shape shape--perfume"></i><span class="tag">Icon</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Chanel</p><h4 class="card__name">Coco Mademoiselle Eau de Parfum</h4><p class="card__meta">Perfume · 50 ml</p>
+          <div class="card__foot"><span class="price">₹13,500</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="fragrance" data-price="12800" style="--c1:#f3d27a;--c2:#c9a45c">
+        <div class="card__media"><i class="shape shape--perfume"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Dior</p><h4 class="card__name">J'adore Eau de Parfum</h4><p class="card__meta">Perfume · 50 ml</p>
+          <div class="card__foot"><span class="price">₹12,800</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="fragrance" data-price="11900" style="--c1:#efe6d6;--c2:#1b1b1b">
+        <div class="card__media"><i class="shape shape--perfume"></i><span class="tag">New</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Yves Saint Laurent</p><h4 class="card__name">Libre Eau de Parfum</h4><p class="card__meta">Perfume · 50 ml</p>
+          <div class="card__foot"><span class="price">₹11,900</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="fragrance" data-price="7400" style="--c1:#dfe5dc;--c2:#1b1b1b">
+        <div class="card__media"><i class="shape shape--perfume"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Jo Malone London</p><h4 class="card__name">Wood Sage &amp; Sea Salt Cologne</h4><p class="card__meta">Cologne · 30 ml</p>
+          <div class="card__foot"><span class="price">₹7,400</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="fragrance" data-price="2495" style="--c1:#cdbde9;--c2:#c9a45c">
+        <div class="card__media"><i class="shape shape--perfume"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Skinn by Titan</p><h4 class="card__name">Celeste Eau de Parfum</h4><p class="card__meta">Perfume · 50 ml</p>
+          <div class="card__foot"><span class="price">₹2,495</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== HAIR ===== -->
+  <section class="group" data-group="hair">
+    <header class="group__head"><h3>Hair</h3><p>Oils and treatments for shine, repair and softness.</p></header>
+    <div class="grid">
+      <article class="card" data-cat="hair" data-price="2900" style="--c1:#e9e4da;--c2:#1b1b1b">
+        <div class="card__media"><i class="shape shape--bottle"></i><span class="tag">Cult</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Olaplex</p><h4 class="card__name">No.3 Hair Perfector</h4><p class="card__meta">Treatment · 100 ml</p>
+          <div class="card__foot"><span class="price">₹2,900</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="hair" data-price="3350" style="--c1:#3a7d96;--c2:#e2742c">
+        <div class="card__media"><i class="shape shape--bottle"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Moroccanoil</p><h4 class="card__name">Treatment Original</h4><p class="card__meta">Hair oil · 100 ml</p>
+          <div class="card__foot"><span class="price">₹3,350</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="hair" data-price="4300" style="--c1:#c88a34;--c2:#e7dcc8">
+        <div class="card__media"><i class="shape shape--bottle"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Kérastase</p><h4 class="card__name">Elixir Ultime L'Huile Originale</h4><p class="card__meta">Hair oil · 100 ml</p>
+          <div class="card__foot"><span class="price">₹4,300</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="hair" data-price="699" style="--c1:#d9a441;--c2:#6b3a1f">
+        <div class="card__media"><i class="shape shape--bottle"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">L'Oréal Paris</p><h4 class="card__name">Extraordinary Oil Serum</h4><p class="card__meta">Hair serum · 100 ml</p>
+          <div class="card__foot"><span class="price">₹699</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== NAILS ===== -->
+  <section class="group" data-group="nails">
+    <header class="group__head"><h3>Nails</h3><p>Lacquers in the shades everyone asks about.</p></header>
+    <div class="grid">
+      <article class="card" data-cat="nails" data-price="850" style="--c1:#b3122a;--c2:#1b1b1b">
+        <div class="card__media"><i class="shape shape--polish"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">OPI</p><h4 class="card__name">Nail Lacquer, Big Apple Red</h4><p class="card__meta">Nail polish · 15 ml</p>
+          <div class="card__foot"><span class="price">₹850</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="nails" data-price="700" style="--c1:#f3d4d6;--c2:#ececec">
+        <div class="card__media"><i class="shape shape--polish"></i><span class="tag">Cult</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Essie</p><h4 class="card__name">Nail Polish, Ballet Slippers</h4><p class="card__meta">Nail polish · 13.5 ml</p>
+          <div class="card__foot"><span class="price">₹700</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="nails" data-price="350" style="--c1:#6c2a4c;--c2:#c9a45c">
+        <div class="card__media"><i class="shape shape--polish"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Lakmé</p><h4 class="card__name">Absolute Gel Stylist Nail Color</h4><p class="card__meta">Nail polish · 15 ml</p>
+          <div class="card__foot"><span class="price">₹350</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== BODY ===== -->
+  <section class="group" data-group="body">
+    <header class="group__head"><h3>Body</h3><p>Rich butters and lotions that smell as good as they feel.</p></header>
+    <div class="grid">
+      <article class="card" data-cat="body" data-price="1795" style="--c1:#efe1c2;--c2:#3a5a3a">
+        <div class="card__media"><i class="shape shape--jar"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">The Body Shop</p><h4 class="card__name">Shea Body Butter</h4><p class="card__meta">Body butter · 200 ml</p>
+          <div class="card__foot"><span class="price">₹1,795</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="body" data-price="2300" style="--c1:#f2c14e;--c2:#e0627a">
+        <div class="card__media"><i class="shape shape--jar"></i><span class="tag">Bestseller</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Sol de Janeiro</p><h4 class="card__name">Brazilian Bum Bum Cream</h4><p class="card__meta">Body cream · 75 ml</p>
+          <div class="card__foot"><span class="price">₹2,300</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="body" data-price="1599" style="--c1:#f7c9d6;--c2:#e9e3de">
+        <div class="card__media"><i class="shape shape--tube"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Bath &amp; Body Works</p><h4 class="card__name">Japanese Cherry Blossom Body Lotion</h4><p class="card__meta">Body lotion · 236 ml</p>
+          <div class="card__foot"><span class="price">₹1,599</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="body" data-price="399" style="--c1:#ffffff;--c2:#1d3f8f">
+        <div class="card__media"><i class="shape shape--jar"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Nivea</p><h4 class="card__name">Soft Light Moisturising Cream</h4><p class="card__meta">Cream · 200 ml</p>
+          <div class="card__foot"><span class="price">₹399</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== TOOLS ===== -->
+  <section class="group" data-group="tools">
+    <header class="group__head"><h3>Tools</h3><p>The brushes and sponges that make it all look effortless.</p></header>
+    <div class="grid">
+      <article class="card" data-cat="tools" data-price="699" style="--c1:#f07f98;--c2:#1b1b1b">
+        <div class="card__media"><i class="shape shape--sponge"></i><span class="tag">Bestseller</span><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Real Techniques</p><h4 class="card__name">Miracle Complexion Sponge</h4><p class="card__meta">Sponge · 1 piece</p>
+          <div class="card__foot"><span class="price">₹699</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="tools" data-price="2400" style="--c1:#f1e7dc;--c2:#1b1b1b">
+        <div class="card__media"><i class="shape shape--brush"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">MAC</p><h4 class="card__name">217S Blending Brush</h4><p class="card__meta">Eye brush</p>
+          <div class="card__foot"><span class="price">₹2,400</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+      <article class="card" data-cat="tools" data-price="1600" style="--c1:#2a2a2a;--c2:#b88f6a">
+        <div class="card__media"><i class="shape shape--brush"></i><button class="wish" type="button" aria-label="Save to wishlist" aria-pressed="false"></button></div>
+        <div class="card__body"><p class="card__brand">Morphe</p><h4 class="card__name">M439 Deluxe Buffer Brush</h4><p class="card__meta">Face brush</p>
+          <div class="card__foot"><span class="price">₹1,600</span><button class="add" type="button">Add to bag</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <div class="empty" id="empty" hidden>
+    <p class="empty__title">Nothing matches that, yet.</p>
+    <p>Try a different word, brand or category.</p>
+    <button class="btn btn--dark" id="reset" type="button">Show everything</button>
+  </div>
+</section>
+
+<!-- ============ PROMISE ============ -->
+<section class="section promise" id="promise">
+  <div class="promise__grid">
+    <div class="promise__item reveal"><span class="promise__icon">✦</span><h3>100% authentic</h3><p>Sourced directly from brands and their authorised distributors.</p></div>
+    <div class="promise__item reveal"><span class="promise__icon">❀</span><h3>Free samples</h3><p>Two deluxe minis with every order above ₹2,000.</p></div>
+    <div class="promise__item reveal"><span class="promise__icon">◌</span><h3>Free delivery</h3><p>On all orders above ₹999, wrapped in recyclable packaging.</p></div>
+    <div class="promise__item reveal"><span class="promise__icon">↺</span><h3>Easy returns</h3><p>Unopened products can be returned within 15 days.</p></div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="news reveal">
+  <h2>Join the Aurelle circle</h2>
+  <p>New launches, beauty rituals and members-only offers, once a week.</p>
+  <form class="news__form" id="newsForm">
+    <input type="email" required placeholder="Your email address" aria-label="Email address">
+    <button class="btn btn--gold" type="submit">Subscribe</button>
+  </form>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__grid">
+    <div>
+      <p class="logo logo--light">AURELLE<span>beauty house</span></p>
+      <p class="footer__note">A curated home for makeup, skincare and fragrance.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="#shop" data-filter="face">Face</a><a href="#shop" data-filter="eyes">Eyes</a><a href="#shop" data-filter="lips">Lips</a><a href="#shop" data-filter="skincare">Skincare</a>
+    </div>
+    <div>
+      <h4>More</h4>
+      <a href="#shop" data-filter="fragrance">Fragrance</a><a href="#shop" data-filter="hair">Hair</a><a href="#shop" data-filter="body">Body</a><a href="#shop" data-filter="tools">Tools</a>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <a href="#promise">Delivery</a><a href="#promise">Returns</a><a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+  <p class="footer__legal">© 2026 Aurelle. Demo storefront: brand and product names belong to their owners; prices are illustrative.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
